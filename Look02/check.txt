@@ -1,0 +1,17 @@
+MATCH 32
+MATCH 114
+MATCH 192
+MATCH 269
+Ray 269 -1 Edge Pupil.002
+Ray 269 1 Edge.003 Pupil.004
+MATCH 330
+Ray 330 -1 Edge Pupil.002
+Ray 330 1 Edge.003 Pupil.004
+Info: No missing files
+Image sources [('brown_eye.png', True)]
+Original action channels and Bezier handles match: ['Breath', 'Dolly', 'Dolly data', 'Gaze', 'Gaze.001', 'Jaw', 'Rise', 'Wyrm']
+Timeline: (1, 334, 24, 54.0)
+Blender 4.3.2
+Read blend: "/workspace/Film/Look02/Look02.blend"
+
+Blender quit

@@ -34,3 +34,4 @@ Thumbs.db
 credentials*.json
 secrets.*
 .secrets/
+/Look02/raw/

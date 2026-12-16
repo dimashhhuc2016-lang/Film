@@ -1,7 +1,11 @@
 # THE LAST OATH
 **EVEN LEGENDS FEAR THE FIRE.**
 
-Актуальная рабочая версия находится в [Look/Look.blend](Look/Look.blend). См. [инструкции для пяти проб](Look/README.md), [сравнение](Look/Comparison.jpg) и [ведомость ресурсов](Look/RESOURCES.md). Корневой Oath.blend и MP4 сохраняют исходный аниматик.
+**Look Development 02** · [Открыть описание и контрольные кадры](Look02/README.md) · [Сцена Blender](Look02/Look02.blend) · [Сравнение с 01](Look02/Comparison.jpg)
+
+[Художественное направление](ART_DIRECTION.md) · [Три утверждённых референса](References/) · [Требования к ассетам](ASSETS.md) · [Источники и лицензии](Look02/SOURCES.md)
+
+Предыдущая версия Look Development 01 находится в [Look/Look.blend](Look/Look.blend). См. [инструкции для пяти проб](Look/README.md), [сравнение](Look/Comparison.jpg) и [ведомость ресурсов](Look/RESOURCES.md). Корневой Oath.blend и MP4 сохраняют исходный аниматик.
 
 Рабочий аниматик • 15 секунд • 24 кадра/с • без реплик
 
