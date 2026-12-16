@@ -1,6 +1,8 @@
 # THE LAST OATH
 **EVEN LEGENDS FEAR THE FIRE.**
 
+**Look Development 04** · [Локальный запуск](Look04/README.md) · [Задание Codex](Look04/LOCAL_TASK.md) · [Шаблон сцены](Look04/Look04.blend) · [Материалы](Look04/Materials.blend)
+
 **Look Development 03** · [Описание](Look03/README.md) · [Blender](Look03/Look03.blend) · [Две пробы](Look03/Comparison.jpg) · [Проверка бесплатных ресурсов](Look03/SOURCES.md) · [Локальная интеграция](Look03/LOCAL.md)
 
 **Look Development 02** · [Открыть описание и контрольные кадры](Look02/README.md) · [Сцена Blender](Look02/Look02.blend) · [Сравнение с 01](Look02/Comparison.jpg)
