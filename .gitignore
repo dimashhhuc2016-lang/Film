@@ -35,3 +35,6 @@ credentials*.json
 secrets.*
 .secrets/
 /Look02/raw/
+
+/Look03/raw/
+/Look03/Delivery/

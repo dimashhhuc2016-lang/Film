@@ -1,0 +1,19 @@
+Helmet 306
+Armour 20
+Dragon 206
+Jaw 21
+Steel 256
+Streets 114
+32 lens 54.0 aperture 19.0 focus 0.19108478724956512
+330 lens 54.0 aperture 53.0 focus 0.875767171382904
+Pupil.002 Edge Pupil.002 723 164
+Pupil.004 Edge.003 Pupil.004 936 143
+Image sources [('brown_eye.png', True)]
+Info: No missing files
+Blender 4.3.2
+Read blend: "/workspace/Film/Look03/Look03.blend"
+
+Blender quit
+
+GAPS_MM Look02.blend [7.65, 7.65]
+GAPS_MM Look03.blend [6.05, 6.2]

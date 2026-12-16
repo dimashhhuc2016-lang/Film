@@ -1,6 +1,8 @@
 # THE LAST OATH
 **EVEN LEGENDS FEAR THE FIRE.**
 
+**Look Development 03** · [Описание](Look03/README.md) · [Blender](Look03/Look03.blend) · [Две пробы](Look03/Comparison.jpg) · [Проверка бесплатных ресурсов](Look03/SOURCES.md) · [Локальная интеграция](Look03/LOCAL.md)
+
 **Look Development 02** · [Открыть описание и контрольные кадры](Look02/README.md) · [Сцена Blender](Look02/Look02.blend) · [Сравнение с 01](Look02/Comparison.jpg)
 
 [Художественное направление](ART_DIRECTION.md) · [Три утверждённых референса](References/) · [Требования к ассетам](ASSETS.md) · [Источники и лицензии](Look02/SOURCES.md)
