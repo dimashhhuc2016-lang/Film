@@ -1,0 +1,14 @@
+220 -1 pixel 1531 -138 incident - reflected Amber error 0.0
+220 1 pixel 1665 -137 incident - reflected Pupil.004 error 1e-07
+242 -1 pixel 1045 140 incident Edge.003 reflected Pupil.002 error 1e-07
+242 1 pixel 1210 141 incident - reflected Pupil.004 error 1e-07
+252 -1 pixel 883 195 incident Edge.003 reflected Pupil.002 error 1e-07
+252 1 pixel 1061 195 incident Edge.005 reflected Pupil.004 error 0.0
+268 -1 pixel 795 210 incident Edge reflected Pupil.002 error 1e-07
+268 1 pixel 985 210 incident Edge.003 reflected Pupil.004 error 1e-07
+280 -1 pixel 771 209 incident Edge reflected Pupil.002 error 0.0
+280 1 pixel 965 209 incident Edge.003 reflected Pupil.004 error 1e-07
+300 -1 pixel 757 200 incident Edge reflected Pupil.002 error 1e-07
+300 1 pixel 956 200 incident Edge.003 reflected Pupil.004 error 1e-07
+330 -1 pixel 745 160 incident Edge reflected Pupil.002 error 0.0
+330 1 pixel 956 160 incident Edge.003 reflected Pupil.004 error 1e-07

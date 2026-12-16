@@ -1,0 +1,36 @@
+# Blender recovery and simulation caches
+*.blend[0-9]*
+*.blend@
+blendcache_*/
+*.bphys
+*.tmp
+*.log
+# Reproducible intermediate frames
+/frames/
+/graded/
+/checks/
+/Look/raw/
+/renders/
+*.exr
+# Local tooling
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.cache/
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+# Local credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.token
+credentials*.json
+secrets.*
+.secrets/

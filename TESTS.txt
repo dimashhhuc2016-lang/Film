@@ -1,0 +1,21 @@
+H.264 / 1280x720 / 24 fps / 360 frames / AAC stereo 48000 Hz / 15.000 seconds
+334 moving frames, cut, title, fade, silence and title hit verified
+Info: No missing files
+Blender 4.3.2
+Read blend: "/workspace/Film/Oath.blend"
+
+Blender quit
+MATCH 32
+MATCH 114
+MATCH 192
+MATCH 269
+Ray 269 -1 Edge Pupil.002
+Ray 269 1 Edge.003 Pupil.004
+MATCH 330
+Ray 330 -1 Edge Pupil.002
+Ray 330 1 Edge.003 Pupil.004
+Info: No missing files
+Blender 4.3.2
+Read blend: "/workspace/Film/Look/Look.blend"
+
+Blender quit
